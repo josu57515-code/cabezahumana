@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Célula Interactiva 3D</title>
+  <!-- Script oficial de Google Model Viewer -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #111827;
+      color: #f9fafb;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    header {
+      padding: 1rem;
+      text-align: center;
+      background-color: #1f2937;
+      border-bottom: 1px solid #374151;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+    model-viewer {
+      width: 100%;
+      flex: 1;
+      background-color: #111827;
+      --poster-color: transparent;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Modelo 3D: Partes de la Célula</h1>
+  </header>
+
+  <!-- Pega aquí tu etiqueta <model-viewer> exportada del editor -->
+<model-viewer src="skull_downloadable.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+    <button class="Hotspot" slot="hotspot-1" data-position="-0.2654279660842129m -0.8297402936183925m 0.5489365531663919m" data-normal="-0.9179687090606093m -0.025565603467275946m 0.39582805497457185m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">MANDIBULA</div>
+    </button><button class="Hotspot" slot="hotspot-2" data-position="0.25854813107039015m -0.2602857008366406m 0.6230753941063404m" data-normal="0.5905150351156504m -0.6229409919533446m 0.5130657987495806m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">HUESO MAXILAR</div>
+    </button><button class="Hotspot" slot="hotspot-3" data-position="-0.10481951482944507m 0.524728539575348m 0.7708059530903989m" data-normal="-0.16281217783752766m 0.31546470880356703m 0.9348658792828423m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">HUESO FRONTAL</div>
+    </button><button class="Hotspot" slot="hotspot-4" data-position="-0.5609051405321218m 0.3983178514733762m 0.3562627880886958m" data-normal="-0.9364223235754283m -0.06028907842547861m 0.34565656211361345m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">HUESO PARIETAL</div>
+    </button><button class="Hotspot" slot="hotspot-5" data-position="0.01576429148203684m 0.1531867777249714m 0.806517148180852m" data-normal="0.30008973405763184m -0.00766406954729386m 0.9538801882580401m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">HUESO NASAL</div>
+    </button><button class="Hotspot" slot="hotspot-6" data-position="0.3830114471193078m 0.05070654256125165m 0.4184413603629107m" data-normal="0.0966403887587406m 0.11183013932719875m 0.9890170146153294m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">HUESO ESFENOIDES</div>
+    </button><button class="Hotspot" slot="hotspot-8" data-position="-0.6262716710152475m 0.22945358988118356m 0.09681916121023099m" data-normal="-0.9255747650723771m -0.23294872723861448m 0.29840617409685644m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">HUESO TEMPORAL</div>
+    </button><button class="Hotspot" slot="hotspot-9" data-position="-0.5048565101040007m -0.13333091886023832m 0.6071836057217253m" data-normal="-0.6842151043377344m -0.20410952500861468m 0.7001349818405457m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">HUESO CIGOMATICO</div>
+    </button><button class="Hotspot" slot="hotspot-10" data-position="0.1548117488474432m 0.015352000237200958m 0.7165800374221827m" data-normal="0.7508993050183257m 0.5774405793371937m 0.32048808255178773m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">HUESO ETMOIDES</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
+
+</body>
+</html>
